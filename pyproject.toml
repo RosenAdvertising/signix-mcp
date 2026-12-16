@@ -1,0 +1,73 @@
+[project]
+name = "signix-mcp"
+version = "0.2.0"
+description = "MCP server for SIGNiX: review and manage signature transactions and retrieve evidence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "httpx>=0.28.1,<0.29",
+    "mcp>=2.3,<3",
+    "pydantic>=2.11,<3",
+]
+classifiers = [
+    "Intended Audience :: Legal Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Office/Business",
+]
+
+[project.urls]
+Homepage = "https://github.com/RosenAdvertising/signix-mcp"
+Repository = "https://github.com/RosenAdvertising/signix-mcp"
+Issues = "https://github.com/RosenAdvertising/signix-mcp/issues"
+
+[project.scripts]
+signix-mcp = "signix_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3,<10",
+    "pytest-asyncio>=1.1,<2",
+    "respx>=0.22,<0.23",
+    "ruff>=0.12,<0.13",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.ruff]
+force-exclude = true
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint.per-file-ignores]
+# Assertions are expected in the offline test suite.
+"tests/*.py" = ["S101"]
+"tests/test_gold_standard_contract.py" = [
+    "B905", "E501", "I001", "RUF001", "RUF005", "RUF007", "UP038",
+]
+
+[tool.ruff.format]
+exclude = ["tests/test_gold_standard_contract.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+exclude = ["tests/test_gold_standard_contract.py"]

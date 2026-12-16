@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<evaluation>
+  <qa_pair>
+    <question>Which state does the service report for docset-1?</question>
+    <answer>Complete</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many signer roles are recorded on docset-1?</question>
+    <answer>2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which role is still waiting on docset-2? Return just its role ID.</question>
+    <answer>P02</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which PDF ID is listed first on docset-1?</question>
+    <answer>PDF:1</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Count the signed PDFs in the completed package for docset-1.</question>
+    <answer>2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which PDF ID on docset-1 belongs to the release?</question>
+    <answer>PDF:2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the byte length shown for PDF:1 in docset-1?</question>
+    <answer>4050</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the final event in the XML audit for docset-1?</question>
+    <answer>Completed</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which date appears in the completion certificate for docset-1? Use YYYY-MM-DD.</question>
+    <answer>2026-11-19</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many signatures are recorded in the audit trail for docset-1?</question>
+    <answer>2</answer>
+  </qa_pair>
+</evaluation>

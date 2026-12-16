@@ -1,0 +1,85 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rosenadvertising/signix-mcp",
+  "description": "Manage SIGNiX signature transactions and retrieve signed documents and audit evidence.",
+  "repository": {
+    "url": "https://github.com/RosenAdvertising/signix-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "signix-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SIGNIX_SPONSOR",
+          "description": "FlexAPI sponsor",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "SIGNIX_CLIENT",
+          "description": "FlexAPI client",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "SIGNIX_USER_ID",
+          "description": "FlexAPI user ID",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "SIGNIX_PASSWORD",
+          "description": "FlexAPI password",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "SIGNIX_ENVIRONMENT",
+          "description": "Choose test or production",
+          "isRequired": true,
+          "isSecret": false,
+          "format": "string"
+        },
+        {
+          "name": "SIGNIX_TIMEOUT_SECONDS",
+          "description": "Request timeout in seconds",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        },
+        {
+          "name": "SIGNIX_MAX_RETRIES",
+          "description": "Maximum number of retries",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        },
+        {
+          "name": "SIGNIX_BACKOFF_SECONDS",
+          "description": "Initial retry delay in seconds",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        },
+        {
+          "name": "SIGNIX_ALLOWED_URL_HOSTS",
+          "description": "Approved HTTPS hosts separated by commas",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
